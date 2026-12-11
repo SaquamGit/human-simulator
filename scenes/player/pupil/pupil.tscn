@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b4v6mkq24oeo0"]
+
+[ext_resource type="Script" uid="uid://btn3sb44e13dn" path="res://scenes/player/pupil/pupil.gd" id="1_fl2ee"]
+
+[node name="pupil" type="Node2D" unique_id=1683163919]
+script = ExtResource("1_fl2ee")
+
+[node name="tint" type="Polygon2D" parent="." unique_id=1067152547]
+scale = Vector2(37.16129, 92.571434)
+polygon = PackedVector2Array(0, 0, 31, 0, 31, 7, 0, 7)

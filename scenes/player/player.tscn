@@ -2,9 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://cdxk3rn25at8v" path="res://scenes/player/blink/blink.tscn" id="1_8afob"]
 [ext_resource type="PackedScene" uid="uid://pq1g1afv3ekq" path="res://scenes/player/breathing/breathing.tscn" id="2_dovo2"]
+[ext_resource type="PackedScene" uid="uid://b4v6mkq24oeo0" path="res://scenes/player/pupil/pupil.tscn" id="3_gmlin"]
 
 [node name="player" type="Node2D" unique_id=1922906682]
 
 [node name="Blink" parent="." unique_id=1540617287 instance=ExtResource("1_8afob")]
 
 [node name="breathing" parent="." unique_id=1379424863 instance=ExtResource("2_dovo2")]
+
+[node name="pupil" parent="." unique_id=1683163919 instance=ExtResource("3_gmlin")]
