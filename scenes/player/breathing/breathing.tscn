@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://pq1g1afv3ekq"]
 
 [ext_resource type="Script" uid="uid://cvpnwgxiap6bv" path="res://scenes/player/breathing/breathingScript.gd" id="1_otgqk"]
+[ext_resource type="Texture2D" uid="uid://dblhqdisil6ea" path="res://scenes/player/breathing/breathingBorderTest.png" id="2_nrapq"]
 
 [node name="breathing" type="Node2D" unique_id=1379424863]
 script = ExtResource("1_otgqk")
+
+[node name="Border" type="Sprite2D" parent="." unique_id=16745230]
+texture = ExtResource("2_nrapq")
