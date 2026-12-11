@@ -2,11 +2,17 @@ extends Node2D
 
 @onready var border = $Border
 
-const SPEED = 0.1
-var breath := 1.0 #start at full breath
+const INHALE_SPEED = 0.3    # units per seccond
+const EXHALE_SPEED = 0.2
+
+var breath := 0.0    # 0.0 = full, 1.0 = empty
 
 func _process(delta):
-	var target = 1.0 if Input.is_action_pressed("breathe") else 0.0
-	breath = move_toward(breath, target, SPEED * delta)
-	border.modulate.a = breath
+	if Input.is_action_pressed("breathe"):
+		var target = 0.0
+		breath = move_toward(breath, target, INHALE_SPEED * delta)
+	else:
+		var target = 1.0
+		breath = move_toward(breath, target, EXHALE_SPEED * delta)
 	
+	border.modulate.a = breath 
