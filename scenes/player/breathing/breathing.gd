@@ -2,8 +2,8 @@ extends Node2D
 
 @onready var border = $Border
 
-const INHALE_SPEED = 0.3    # units per seccond
-const EXHALE_SPEED = 0.2
+const INHALE_SPEED = 0.7    # units per seccond
+const EXHALE_SPEED = 0.1
 
 var breath := 0.0    # 0.0 = full, 1.0 = empty
 

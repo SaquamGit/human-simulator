@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bqjbjtkfmei2p" path="res://scenes/player/blink/blink-1.png" id="2_dgxeu"]
 [ext_resource type="Texture2D" uid="uid://kqka15hrcc00" path="res://scenes/player/blink/blink-2.png" id="3_f11hy"]
 [ext_resource type="Texture2D" uid="uid://danmmfaxaj75p" path="res://scenes/player/blink/blink-3.png" id="4_p2dio"]
+[ext_resource type="Shader" uid="uid://bcvbnolsfh5k7" path="res://scenes/player/blink/grain.gdshader" id="6_f11hy"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rw746"]
 animations = [{
@@ -26,6 +27,12 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rw746"]
+shader = ExtResource("6_f11hy")
+shader_parameter/intensity = 1.0
+shader_parameter/grain_size = 3.0
+shader_parameter/grain_speed = 30.0
+
 [node name="Blink" type="Node2D" unique_id=1540617287]
 script = ExtResource("1_dgxeu")
 
@@ -41,3 +48,14 @@ scale = Vector2(7.2, 7.2)
 sprite_frames = SubResource("SpriteFrames_rw746")
 frame_progress = 0.26741213
 flip_h = true
+
+[node name="Grain" type="ColorRect" parent="." unique_id=362419143]
+material = SubResource("ShaderMaterial_rw746")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1152.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
