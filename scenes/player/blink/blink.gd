@@ -3,7 +3,7 @@ extends Node2D
 @onready var left_eye = $LeftEye
 @onready var right_eye = $RightEye
 
-const speed := 12.0
+const speed := 36.0
 var left_amt := 0.0
 var right_amt := 0.0
 func _ready():

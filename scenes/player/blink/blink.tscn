@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cdxk3rn25at8v"]
 
-[ext_resource type="Script" uid="uid://xau7ru8h1emc" path="res://scenes/player/blink/blink.gd" id="1_dgxeu"]
-[ext_resource type="Texture2D" uid="uid://b7nktf3fdxp0a" path="res://scenes/player/blink/blink-0.png" id="1_xicba"]
-[ext_resource type="Texture2D" uid="uid://cqqrg73lrhh8n" path="res://scenes/player/blink/blink-1.png" id="2_dgxeu"]
-[ext_resource type="Texture2D" uid="uid://bkjwcwjcobt8x" path="res://scenes/player/blink/blink-2.png" id="3_f11hy"]
-[ext_resource type="Texture2D" uid="uid://0chjiwcpctg5" path="res://scenes/player/blink/blink-3.png" id="4_p2dio"]
+[ext_resource type="Script" uid="uid://3nlnlvv1m188" path="res://scenes/player/blink/blink.gd" id="1_dgxeu"]
+[ext_resource type="Texture2D" uid="uid://cvydyqwmkpus5" path="res://scenes/player/blink/blink-0.png" id="1_xicba"]
+[ext_resource type="Texture2D" uid="uid://bqjbjtkfmei2p" path="res://scenes/player/blink/blink-1.png" id="2_dgxeu"]
+[ext_resource type="Texture2D" uid="uid://kqka15hrcc00" path="res://scenes/player/blink/blink-2.png" id="3_f11hy"]
+[ext_resource type="Texture2D" uid="uid://danmmfaxaj75p" path="res://scenes/player/blink/blink-3.png" id="4_p2dio"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rw746"]
 animations = [{
@@ -30,13 +30,13 @@ animations = [{
 script = ExtResource("1_dgxeu")
 
 [node name="LeftEye" type="AnimatedSprite2D" parent="." unique_id=915721004]
-position = Vector2(288, 324)
+position = Vector2(324, 324)
 scale = Vector2(7.2, 7.2)
 sprite_frames = SubResource("SpriteFrames_rw746")
 frame_progress = 0.26741213
 
 [node name="RightEye" type="AnimatedSprite2D" parent="." unique_id=111549517]
-position = Vector2(864, 324)
+position = Vector2(828, 324)
 scale = Vector2(7.2, 7.2)
 sprite_frames = SubResource("SpriteFrames_rw746")
 frame_progress = 0.26741213
