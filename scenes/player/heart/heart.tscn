@@ -2,9 +2,44 @@
 
 [ext_resource type="Script" uid="uid://jhnkcvfix183" path="res://scenes/player/heart/heart.gd" id="1_nt8xa"]
 [ext_resource type="AudioStream" uid="uid://cvfrtenqjek0q" path="res://scenes/player/heart/heartbeat.mp3" id="2_7nuo5"]
+[ext_resource type="Texture2D" uid="uid://b3r0y2qu01i4h" path="res://scenes/player/heart/heart-0.png" id="3_vaqac"]
+[ext_resource type="Texture2D" uid="uid://cxijrygsqddet" path="res://scenes/player/heart/heart-1.png" id="4_5hx23"]
+[ext_resource type="Texture2D" uid="uid://c16ew5davqa2p" path="res://scenes/player/heart/heart-2.png" id="5_eewph"]
+[ext_resource type="AudioStream" uid="uid://dgsewfg6d3nkc" path="res://scenes/player/heart/heartbeat1.wav" id="6_eewph"]
+[ext_resource type="AudioStream" uid="uid://brlwafbgxdkpr" path="res://scenes/player/heart/heartbeat2.wav" id="7_44o8i"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pqw7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_vaqac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5hx23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_eewph")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="heart" type="Node2D" unique_id=442636608]
 script = ExtResource("1_nt8xa")
 
 [node name="heartbeat" type="AudioStreamPlayer" parent="." unique_id=1084733644]
 stream = ExtResource("2_7nuo5")
+
+[node name="Heart-monitor" type="AnimatedSprite2D" parent="." unique_id=1604248321]
+position = Vector2(265.705, 320)
+scale = Vector2(7.2, 7.2)
+sprite_frames = SubResource("SpriteFrames_pqw7v")
+frame = 2
+frame_progress = 0.6118265
+
+[node name="Heartbeat1" type="AudioStreamPlayer" parent="." unique_id=1387719032]
+stream = ExtResource("6_eewph")
+
+[node name="Heartbeat2" type="AudioStreamPlayer" parent="." unique_id=454834972]
+stream = ExtResource("7_44o8i")
