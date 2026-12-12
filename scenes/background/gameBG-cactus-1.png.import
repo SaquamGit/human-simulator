@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cc2j0fgf3705"
-path="res://.godot/imported/background.jpg-8317e106221ecb88d89c587480923d4c.ctex"
+uid="uid://bmk4xg21gmbgl"
+path="res://.godot/imported/gameBG-cactus-1.png-c8785b5eacb431183ccb8beddee07746.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/background/background.jpg"
-dest_files=["res://.godot/imported/background.jpg-8317e106221ecb88d89c587480923d4c.ctex"]
+source_file="res://scenes/background/gameBG-cactus-1.png"
+dest_files=["res://.godot/imported/gameBG-cactus-1.png-c8785b5eacb431183ccb8beddee07746.ctex"]
 
 [params]
 

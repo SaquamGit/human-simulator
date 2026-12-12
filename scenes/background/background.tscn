@@ -1,25 +1,152 @@
 [gd_scene format=3 uid="uid://b0csteycvxbut"]
 
-[ext_resource type="Texture2D" uid="uid://cc2j0fgf3705" path="res://scenes/background/background.jpg" id="1_iheb5"]
+[ext_resource type="Script" uid="uid://dqii70uhoohpq" path="res://scenes/background/background.gd" id="1_6b31t"]
+[ext_resource type="Texture2D" uid="uid://c65avqsfxtsur" path="res://scenes/background/gameBG-road.png" id="1_iheb5"]
+[ext_resource type="Texture2D" uid="uid://bleyw7lv834xo" path="res://scenes/background/gameBG-road-markings-0.png" id="2_ewwm8"]
+[ext_resource type="Texture2D" uid="uid://bcijolps4b3wx" path="res://scenes/background/gameBG-road-markings-1.png" id="3_jjv1t"]
+[ext_resource type="Texture2D" uid="uid://biwfokytoyy47" path="res://scenes/background/gameBG-road-markings-2.png" id="4_03sym"]
+[ext_resource type="Texture2D" uid="uid://o8hv4jj1vt34" path="res://scenes/background/gameBG-car.png" id="5_o0ti4"]
+[ext_resource type="Texture2D" uid="uid://do2b4chnm52an" path="res://scenes/background/gameBG-cactus-0.png" id="6_gco5v"]
+[ext_resource type="Texture2D" uid="uid://bmk4xg21gmbgl" path="res://scenes/background/gameBG-cactus-1.png" id="7_3mmpu"]
+[ext_resource type="Texture2D" uid="uid://dn3dsre2o32j2" path="res://scenes/background/gameBG-cactus-2.png" id="8_aga1r"]
+[ext_resource type="Texture2D" uid="uid://cnusi6oyoxu31" path="res://scenes/background/gameBG-steering_wheel-0.png" id="9_f8rsd"]
+[ext_resource type="Texture2D" uid="uid://47kemwobw8gb" path="res://scenes/background/gameBG-steering_wheel-1.png" id="10_soemf"]
+[ext_resource type="Texture2D" uid="uid://cc44tm25ab45" path="res://scenes/background/gameBG-steering_wheel-2.png" id="11_47xph"]
+[ext_resource type="Texture2D" uid="uid://d7nivvv3hik7" path="res://scenes/background/gameBG-steering_wheel-3.png" id="12_6b31t"]
+[ext_resource type="Texture2D" uid="uid://qle753p8fndt" path="res://scenes/background/gameBG-phone.png" id="13_47xph"]
+[ext_resource type="Texture2D" uid="uid://cx2537hfx1tdg" path="res://scenes/background/gameBG-biscuit_button-0.png" id="14_6b31t"]
+[ext_resource type="Texture2D" uid="uid://dolxl80y0tgi5" path="res://scenes/background/gameBG-biscuit_button-1.png" id="15_oh4jf"]
+[ext_resource type="Texture2D" uid="uid://q7qs33k8aewp" path="res://scenes/background/gameBG-thumb-0.png" id="16_xfup8"]
+[ext_resource type="Texture2D" uid="uid://jwy3pdetw4b0" path="res://scenes/background/gameBG-thumb-1.png" id="17_c16tb"]
+[ext_resource type="Texture2D" uid="uid://bnga2bagwb3e5" path="res://scenes/background/gameBG-thumb-2.png" id="18_2wmjm"]
 
-[sub_resource type="GDScript" id="GDScript_iheb5"]
-script/source = "extends Node2D
+[sub_resource type="SpriteFrames" id="SpriteFrames_rw746"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ewwm8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jjv1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_03sym")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
-@onready var bg = $backgroundSprite
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+[sub_resource type="SpriteFrames" id="SpriteFrames_pqw7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_gco5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3mmpu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_aga1r")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_l7gqt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_f8rsd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_soemf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_47xph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_6b31t")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-"
+[sub_resource type="SpriteFrames" id="SpriteFrames_fis4r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_6b31t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_oh4jf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qfyd3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_xfup8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_c16tb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_2wmjm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="background" type="Node2D" unique_id=1207883646]
-script = SubResource("GDScript_iheb5")
+script = ExtResource("1_6b31t")
 
-[node name="backgroundSprite" type="Sprite2D" parent="." unique_id=1947557117]
+[node name="Road" type="Sprite2D" parent="." unique_id=1947557117]
 position = Vector2(576, 324)
-scale = Vector2(1.5652174, 1.5652175)
+scale = Vector2(7.2, 7.2)
 texture = ExtResource("1_iheb5")
+
+[node name="Road_markings" type="AnimatedSprite2D" parent="." unique_id=845350853]
+position = Vector2(576, 324)
+scale = Vector2(7.2, 7.2)
+sprite_frames = SubResource("SpriteFrames_rw746")
+frame = 2
+frame_progress = 0.06700806
+
+[node name="Car" type="Sprite2D" parent="." unique_id=380818022]
+position = Vector2(576, 324)
+scale = Vector2(7.2, 7.2)
+texture = ExtResource("5_o0ti4")
+
+[node name="Cacti" type="AnimatedSprite2D" parent="." unique_id=1338994665]
+position = Vector2(576, 324)
+scale = Vector2(7.2, 7.2)
+sprite_frames = SubResource("SpriteFrames_pqw7v")
+
+[node name="Steering_wheel" type="AnimatedSprite2D" parent="." unique_id=713748228]
+position = Vector2(576, 324)
+scale = Vector2(7.2, 7.2)
+sprite_frames = SubResource("SpriteFrames_l7gqt")
+
+[node name="Phone" type="Sprite2D" parent="." unique_id=374721660]
+position = Vector2(576, 324)
+scale = Vector2(7.2, 7.2)
+texture = ExtResource("13_47xph")
+
+[node name="Screen" type="AnimatedSprite2D" parent="." unique_id=555839358]
+position = Vector2(576, 324)
+scale = Vector2(7.2, 7.2)
+sprite_frames = SubResource("SpriteFrames_fis4r")
+
+[node name="Hand" type="AnimatedSprite2D" parent="." unique_id=255287918]
+position = Vector2(576, 324)
+scale = Vector2(7.2, 7.2)
+sprite_frames = SubResource("SpriteFrames_qfyd3")
+frame_progress = 0.15547894
