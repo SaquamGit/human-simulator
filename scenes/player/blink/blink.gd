@@ -6,7 +6,7 @@ extends Node2D
 
 const GRAIN_DELAY := 0.1
 const GRAIN_FADE_TIME := 2.0
-const GRAIN_MAX := 0.1
+const GRAIN_MAX := 0.15
 var closed_time := 0.0
 const speed := 36.0
 var left_amt := 0.0
