@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://0nukqi8hupmq"]
+
+[ext_resource type="Script" uid="uid://cc5oweawkkel5" path="res://scenes/menus/death-screen/death-screen.gd" id="1_vwkpv"]
+[ext_resource type="Texture2D" uid="uid://udajemmvcfnj" path="res://scenes/menus/death-screen/death-screen-background.png" id="2_5nky5"]
+[ext_resource type="Texture2D" uid="uid://bvs5gk07nyts1" path="res://scenes/menus/death-screen/death-screen-YOU.png" id="3_4s8hy"]
+[ext_resource type="Texture2D" uid="uid://0lier47kddra" path="res://scenes/menus/death-screen/death-screen-DIED.png" id="4_er68x"]
+[ext_resource type="FontFile" uid="uid://cufigewq70n85" path="res://pixeloid-font/PixeloidMono.ttf" id="5_4s8hy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rkb6p"]
+font = ExtResource("5_4s8hy")
+font_size = 47
+
+[node name="death-screen" type="Control" unique_id=1444467077]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_vwkpv")
+
+[node name="background" type="Sprite2D" parent="." unique_id=1399648583]
+self_modulate = Color(1, 1, 1, 0)
+position = Vector2(576, 324)
+scale = Vector2(7.2000003, 7.2000003)
+texture = ExtResource("2_5nky5")
+
+[node name="you" type="Sprite2D" parent="background" unique_id=1294601151]
+modulate = Color(1, 1, 1, 0)
+texture = ExtResource("3_4s8hy")
+
+[node name="died" type="Sprite2D" parent="background" unique_id=1779755579]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(0, -2.6226044e-06)
+texture = ExtResource("4_er68x")
+
+[node name="death-message" type="Label" parent="." unique_id=1953998134]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 50.0
+offset_right = 1102.0
+offset_bottom = 648.0
+text = "This death message shows up when/n the cause of death is unknown. "
+label_settings = SubResource("LabelSettings_rkb6p")
+horizontal_alignment = 1
+vertical_alignment = 1
+paragraph_separator = "/n"

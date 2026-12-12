@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvs5gk07nyts1"
-path="res://.godot/imported/death-screen-YOU.png-08f3be6e62b2c95dd0ee343593e07a3f.ctex"
+uid="uid://udajemmvcfnj"
+path="res://.godot/imported/death-screen-background.png-30f8f56e0cd4755b4f4eb0b9ad616ecf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://death-screen-YOU.png"
-dest_files=["res://.godot/imported/death-screen-YOU.png-08f3be6e62b2c95dd0ee343593e07a3f.ctex"]
+source_file="res://scenes/menus/death-screen/death-screen-background.png"
+dest_files=["res://.godot/imported/death-screen-background.png-30f8f56e0cd4755b4f4eb0b9ad616ecf.ctex"]
 
 [params]
 
