@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bexw5b1qp5iad"]
+
+[ext_resource type="Script" uid="uid://jhnkcvfix183" path="res://scenes/player/heart/heart.gd" id="1_nt8xa"]
+[ext_resource type="AudioStream" uid="uid://cvfrtenqjek0q" path="res://scenes/player/heart/heartbeat.mp3" id="2_7nuo5"]
+
+[node name="heart" type="Node2D" unique_id=442636608]
+script = ExtResource("1_nt8xa")
+
+[node name="heartbeat" type="AudioStreamPlayer" parent="." unique_id=1084733644]
+stream = ExtResource("2_7nuo5")
