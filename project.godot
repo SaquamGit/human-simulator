@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="human-simulator"
-run/main_scene="uid://ccj8edh167xhi"
+run/main_scene="uid://se6nb2fd6qbj"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

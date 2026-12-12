@@ -12,7 +12,7 @@ var time_until_change = 2
 func _process(delta):
 	if time_until_change <= 0:
 		target = rng.randf_range(0, 1)
-		time_until_change = 50
+		time_until_change = 100
 	size = move_toward(size, target, SPEED * delta)
 	
 	size = clampf(size, 0.0, 1.0)
@@ -23,8 +23,7 @@ func _process(delta):
 		tint.color = Color(0, 0, 0, 0.5 - size)
 	else:
 		tint.color = Color(1, 1, 1, size - 0.5)
-		
-	print(tint.color)
+
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("pupil_bigger"): size += 0.03
