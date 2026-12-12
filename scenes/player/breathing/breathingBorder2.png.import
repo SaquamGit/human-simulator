@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dblhqdisil6ea"
-path="res://.godot/imported/breathingBorderTest.png-7df0df29ef03e01b38e9911e48e66af1.ctex"
+uid="uid://csgegndi3g16h"
+path="res://.godot/imported/breathingBorder2.png-970d1b830fda54bed6b0d55c36f1b496.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/player/breathing/breathingBorderTest.png"
-dest_files=["res://.godot/imported/breathingBorderTest.png-7df0df29ef03e01b38e9911e48e66af1.ctex"]
+source_file="res://scenes/player/breathing/breathingBorder2.png"
+dest_files=["res://.godot/imported/breathingBorder2.png-970d1b830fda54bed6b0d55c36f1b496.ctex"]
 
 [params]
 
