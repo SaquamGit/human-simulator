@@ -4,13 +4,19 @@ signal score_changed(new_score: int)
 
 enum Death {
 	SUFFOCATED,
+	PupilFail,
 	}
 
 const DEATH_MESSAGES = {
 		Death.SUFFOCATED: [
 			"You must breathe to stay alive.", 
 			"It's okay. Just breathe. In and out."
-			]
+			],
+		Death.PupilFail: [
+			"Let your eyes drift or your car will do it too.", 
+			"Adjust your pupil size to see your phone-- I mean the road.",
+			"Focus your eyes with the scroll wheel."
+			],
 		
 }
 

@@ -30,6 +30,9 @@ func _process(delta):
 	else:
 		tint.color = Color(1, 1, 1, size - 0.5)
 	blur_rect.material.set_shader_parameter("pupil", size)
+	if size > 0.56 or size < 0.47:
+		if timeSinceChange >= 0.8:
+			Game.game_over(Game.Death.PupilFail)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -43,3 +46,4 @@ func _unhandled_input(event: InputEvent) -> void:
 		target_reached = true
 		if size <= 0.52 && size >= 0.48:
 			size = 0.5
+			
