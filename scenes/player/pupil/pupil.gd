@@ -10,6 +10,7 @@ var size = 0.5
 var target = 0.5
 var time_until_change = 2
 var target_reached: bool = true
+var time_since_change = 0.0
 
 func _process(delta):
 	if time_until_change <= 0:
@@ -25,14 +26,19 @@ func _process(delta):
 	tint.color.v = size
 	time_until_change -= delta
 	
+	if size <= 0.53 && size >= 0.44:
+		time_since_change = 0.0
+	
 	if size < 0.5:
 		tint.color = Color(0, 0, 0, 0.5 - size)
 	else:
 		tint.color = Color(1, 1, 1, size - 0.5)
 	blur_rect.material.set_shader_parameter("pupil", size)
-	if size > 0.56 or size < 0.47:
-		if timeSinceChange >= 0.8:
-			Game.game_over(Game.Death.PupilFail)
+	
+	if size > 0.53 or size < 0.44 :
+		time_since_change += delta
+		if time_since_change >= 0.8:
+			Game.game_over(Game.Death.PUPILFAIL)
 
 
 func _unhandled_input(event: InputEvent) -> void:
