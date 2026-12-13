@@ -11,7 +11,7 @@ shader_parameter/pupil = 0.5
 script = ExtResource("1_fl2ee")
 
 [node name="tint" type="Polygon2D" parent="." unique_id=1067152547]
-scale = Vector2(37.16129, 92.571434)
+scale = Vector2(5.1612906, 12.857143)
 polygon = PackedVector2Array(0, 0, 31, 0, 31, 7, 0, 7)
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=654358062]

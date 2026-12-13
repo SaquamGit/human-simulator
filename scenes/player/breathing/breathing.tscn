@@ -7,6 +7,5 @@
 script = ExtResource("1_nrapq")
 
 [node name="Border" type="Sprite2D" parent="." unique_id=16745230]
-position = Vector2(576.00006, 324)
-scale = Vector2(7.2000003, 7.1999993)
+position = Vector2(80, 45)
 texture = ExtResource("2_nrapq")

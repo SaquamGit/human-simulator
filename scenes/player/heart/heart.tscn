@@ -32,8 +32,7 @@ script = ExtResource("1_nt8xa")
 stream = ExtResource("2_7nuo5")
 
 [node name="Heart-monitor" type="AnimatedSprite2D" parent="." unique_id=1604248321]
-position = Vector2(265.705, 320)
-scale = Vector2(7.2, 7.2)
+position = Vector2(40, 45)
 sprite_frames = SubResource("SpriteFrames_pqw7v")
 frame = 2
 frame_progress = 0.6118265

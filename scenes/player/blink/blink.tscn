@@ -37,14 +37,12 @@ shader_parameter/grain_speed = 30.0
 script = ExtResource("1_dgxeu")
 
 [node name="LeftEye" type="AnimatedSprite2D" parent="." unique_id=915721004]
-position = Vector2(324, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(45, 45)
 sprite_frames = SubResource("SpriteFrames_rw746")
 frame_progress = 0.26741213
 
 [node name="RightEye" type="AnimatedSprite2D" parent="." unique_id=111549517]
-position = Vector2(828, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(115, 45)
 sprite_frames = SubResource("SpriteFrames_rw746")
 frame_progress = 0.26741213
 flip_h = true
@@ -54,8 +52,8 @@ material = SubResource("ShaderMaterial_rw746")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 1152.0
-offset_bottom = 648.0
+offset_right = 160.0
+offset_bottom = 90.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2

@@ -109,44 +109,36 @@ animations = [{
 script = ExtResource("1_6b31t")
 
 [node name="Road" type="Sprite2D" parent="." unique_id=1947557117]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 texture = ExtResource("1_iheb5")
 
 [node name="Road_markings" type="AnimatedSprite2D" parent="." unique_id=845350853]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 sprite_frames = SubResource("SpriteFrames_rw746")
 frame = 2
 frame_progress = 0.06700806
 
 [node name="Car" type="Sprite2D" parent="." unique_id=380818022]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 texture = ExtResource("5_o0ti4")
 
 [node name="Cacti" type="AnimatedSprite2D" parent="." unique_id=1338994665]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 sprite_frames = SubResource("SpriteFrames_pqw7v")
 
 [node name="Steering_wheel" type="AnimatedSprite2D" parent="." unique_id=713748228]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 sprite_frames = SubResource("SpriteFrames_l7gqt")
 
 [node name="Phone" type="Sprite2D" parent="." unique_id=374721660]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 texture = ExtResource("13_47xph")
 
 [node name="Screen" type="AnimatedSprite2D" parent="." unique_id=555839358]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 sprite_frames = SubResource("SpriteFrames_fis4r")
 
 [node name="Hand" type="AnimatedSprite2D" parent="." unique_id=255287918]
-position = Vector2(576, 324)
-scale = Vector2(7.2, 7.2)
+position = Vector2(80, 45)
 sprite_frames = SubResource("SpriteFrames_qfyd3")
 frame_progress = 0.15547894
