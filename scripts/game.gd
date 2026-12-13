@@ -35,8 +35,10 @@ func add_score(amount: int):
 	score_changed.emit(score)
 	print(score)
 	
-func reset_score():
+func reset():
 	score = 0
+	death_cause = -1
+	is_game_over = false
 	score_changed.emit(score)
 	
 func game_over(cause: Death):
