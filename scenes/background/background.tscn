@@ -110,7 +110,6 @@ animations = [{
 [sub_resource type="LabelSettings" id="LabelSettings_6b31t"]
 font = ExtResource("20_oh4jf")
 font_size = 9
-font_color = Color(0, 0, 0, 1)
 
 [node name="background" type="Control" unique_id=1258602999]
 layout_mode = 3
@@ -153,6 +152,7 @@ sprite_frames = SubResource("SpriteFrames_qfyd3")
 frame_progress = 0.15547894
 
 [node name="Score" type="Label" parent="." unique_id=105282773]
+modulate = Color(0.67, 0, 0, 1)
 custom_minimum_size = Vector2(34, 11)
 custom_maximum_size = Vector2(34, 11)
 layout_mode = 0
