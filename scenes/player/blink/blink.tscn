@@ -6,6 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://kqka15hrcc00" path="res://scenes/player/blink/blink-2.png" id="3_f11hy"]
 [ext_resource type="Texture2D" uid="uid://danmmfaxaj75p" path="res://scenes/player/blink/blink-3.png" id="4_p2dio"]
 [ext_resource type="Shader" uid="uid://bcvbnolsfh5k7" path="res://scenes/player/blink/grain.gdshader" id="6_f11hy"]
+[ext_resource type="Shader" uid="uid://bvbof8iavu15m" path="res://scenes/player/blink/blinkblur.gdshader" id="7_p2dio"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_npwso"]
+shader = ExtResource("7_p2dio")
+shader_parameter/blur = 0.0
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rw746"]
 animations = [{
@@ -35,6 +40,29 @@ shader_parameter/grain_speed = 30.0
 
 [node name="Blink" type="Node2D" unique_id=1540617287]
 script = ExtResource("1_dgxeu")
+
+[node name="EyeBlurL" type="ColorRect" parent="." unique_id=1976439680]
+material = SubResource("ShaderMaterial_npwso")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 80.0
+offset_bottom = 90.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="EyeBlurR" type="ColorRect" parent="." unique_id=1983099340]
+material = SubResource("ShaderMaterial_npwso")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_right = 160.0
+offset_bottom = 90.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
 [node name="LeftEye" type="AnimatedSprite2D" parent="." unique_id=915721004]
 position = Vector2(45, 45)

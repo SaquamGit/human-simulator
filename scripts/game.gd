@@ -5,6 +5,8 @@ signal score_changed(new_score: int)
 enum Death {
 	SUFFOCATED,
 	PUPILFAIL,
+	EYESBLURRY,
+	EYESCLOSED,
 	}
 
 const DEATH_MESSAGES = {
@@ -17,6 +19,14 @@ const DEATH_MESSAGES = {
 			"Adjust your pupil size to see your phone-- I mean the road.",
 			"Focus your eyes with the scroll wheel."
 			],
+		Death.EYESBLURRY: [
+			"Blink if you need help", 
+			"You have eyelids for a reason. Use them.",
+			],
+		Death.EYESCLOSED: [
+			"Eyes on the road.", 
+			"Open your eyes.",
+			],
 		
 }
 
@@ -26,9 +36,6 @@ var death_cause := -1  # -1 = unknown
 var score := 0
 var high_score := 0
 
-
-func _ready():
-	high_score # Make it get your highscore from somewhere
 
 func add_score(amount: int):
 	score += amount

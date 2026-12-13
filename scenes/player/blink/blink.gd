@@ -3,10 +3,17 @@ extends Node2D
 @onready var left_eye = $LeftEye
 @onready var right_eye = $RightEye
 @onready var grain = $Grain
+@onready var Lblur = $EyeBlurL
+@onready var Rblur = $EyeBlurR
 
 const GRAIN_DELAY := 0.1
 const GRAIN_FADE_TIME := 2.0
 const GRAIN_MAX := 0.15
+const BLUR_MAX := 1.0
+const BLUR_FADE_TIME := 2.0
+const BLUR_DELAY := 4.0
+var OPEN_TIMEL := 0.0
+var OPEN_TIMER := 0.0
 var closed_time := 0.0
 const speed := 36.0
 var left_amt := 0.0
@@ -14,6 +21,8 @@ var right_amt := 0.0
 func _ready():
 	left_eye.stop()
 	right_eye.stop()
+	Lblur.material = Lblur.material.duplicate()
+	Rblur.material = Rblur.material.duplicate()
 	
 func _process(delta):
 	var l = 4.0 if Input.is_action_pressed("blink_left") else 0.0
@@ -22,13 +31,27 @@ func _process(delta):
 	right_amt = move_toward(right_amt, r, speed * delta)
 	update_eye(left_eye, left_amt)
 	update_eye(right_eye, right_amt)
+	if left_amt >= 4.0:
+		OPEN_TIMEL = 0.0
+	else:
+		OPEN_TIMEL += delta
+		
+	if right_amt >= 4.0:
+		OPEN_TIMER = 0.0
+	else:
+		OPEN_TIMER += delta
+		
 	var both_closed = left_amt >= 4.0 and right_amt >= 4.0
 	if both_closed:
 		closed_time += delta
 	else:
 		closed_time = 0.0
 	var t = clamp((closed_time - GRAIN_DELAY) / GRAIN_FADE_TIME, 0.0, 1.0)
+	var bL = clamp((OPEN_TIMEL - BLUR_DELAY) / BLUR_FADE_TIME, 0.0, 1.0)
+	var bR = clamp((OPEN_TIMER- BLUR_DELAY) / BLUR_FADE_TIME, 0.0, 1.0)
 	grain.material.set_shader_parameter("intensity", t * GRAIN_MAX)
+	Lblur.material.set_shader_parameter("blur", bL * BLUR_MAX)
+	Rblur.material.set_shader_parameter("blur", bR * BLUR_MAX)
 
 func update_eye(eye, amt):
 	eye.visible = amt > 0.0
