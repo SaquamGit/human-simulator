@@ -1,4 +1,4 @@
-extends Node2D
+extends Control
 
 @onready var road = $Road_markings
 @onready var cacti = $Cacti
@@ -27,6 +27,7 @@ func _ready():
 	cacti.animation_finished.connect(_on_cacti_finished)
 	_wait_then_play_cacti()
 
+
 func _on_finished(sprite):
 	# Finished forwards (sitting on the last frame): go backwards.
 	# Finished backwards (sitting on frame 0): go forwards.
@@ -38,11 +39,11 @@ func _on_finished(sprite):
 func _on_hand_frame_changed():
 	# Frame 0 is the pressing frame of the hand
 	if hand.frame == 0:
+		Game.add_score(1)
 		screen.frame = 1
 	else:
 		screen.frame = 0
 		
-
 
 func _on_cacti_finished():
 	cacti.hide()

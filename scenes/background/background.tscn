@@ -19,6 +19,8 @@
 [ext_resource type="Texture2D" uid="uid://q7qs33k8aewp" path="res://scenes/background/gameBG-thumb-0.png" id="16_xfup8"]
 [ext_resource type="Texture2D" uid="uid://jwy3pdetw4b0" path="res://scenes/background/gameBG-thumb-1.png" id="17_c16tb"]
 [ext_resource type="Texture2D" uid="uid://bnga2bagwb3e5" path="res://scenes/background/gameBG-thumb-2.png" id="18_2wmjm"]
+[ext_resource type="FontFile" uid="uid://dss2s4x15hk6p" path="res://pixeloid-font/PixeloidSans.ttf" id="20_xfup8"]
+[ext_resource type="Script" uid="uid://dl0w7wu26fc8x" path="res://scenes/background/score_label.gd" id="21_xfup8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rw746"]
 animations = [{
@@ -105,7 +107,14 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="background" type="Node2D" unique_id=1207883646]
+[sub_resource type="LabelSettings" id="LabelSettings_6b31t"]
+font = ExtResource("20_xfup8")
+font_size = 9
+font_color = Color(0, 0, 0, 1)
+
+[node name="background" type="Control" unique_id=1258602999]
+layout_mode = 3
+anchors_preset = 0
 script = ExtResource("1_6b31t")
 
 [node name="Road" type="Sprite2D" parent="." unique_id=1947557117]
@@ -142,3 +151,17 @@ sprite_frames = SubResource("SpriteFrames_fis4r")
 position = Vector2(80, 45)
 sprite_frames = SubResource("SpriteFrames_qfyd3")
 frame_progress = 0.15547894
+
+[node name="Score" type="Label" parent="." unique_id=105282773]
+custom_minimum_size = Vector2(34, 11)
+custom_maximum_size = Vector2(34, 11)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 60.0
+offset_right = 100.0
+offset_bottom = 71.0
+text = "12345"
+label_settings = SubResource("LabelSettings_6b31t")
+horizontal_alignment = 1
+text_overrun_behavior = 1
+script = ExtResource("21_xfup8")
