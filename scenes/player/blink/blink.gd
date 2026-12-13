@@ -6,12 +6,17 @@ extends Node2D
 @onready var Lblur = $EyeBlurL
 @onready var Rblur = $EyeBlurR
 
+const DEATH_BLUR := 1.0   # blur level that counts as "too blurry"
+const DEATH_TIME := 3.0   # seconds either condition must last
+var blurry_time := 0.0
+var dead := false
+
 const GRAIN_DELAY := 0.1
 const GRAIN_FADE_TIME := 2.0
 const GRAIN_MAX := 0.15
 const BLUR_MAX := 1.0
 const BLUR_FADE_TIME := 2.0
-const BLUR_DELAY := 4.0
+const BLUR_DELAY := 3.0
 var OPEN_TIMEL := 0.0
 var OPEN_TIMER := 0.0
 var closed_time := 0.0
@@ -52,6 +57,20 @@ func _process(delta):
 	grain.material.set_shader_parameter("intensity", t * GRAIN_MAX)
 	Lblur.material.set_shader_parameter("blur", bL * BLUR_MAX)
 	Rblur.material.set_shader_parameter("blur", bR * BLUR_MAX)
+	
+	var blurry = bL * BLUR_MAX >= DEATH_BLUR and bR * BLUR_MAX >= DEATH_BLUR
+	if blurry:
+		blurry_time += delta
+	else:
+		blurry_time = 0.0
+
+	if not dead:
+		if blurry_time >= DEATH_TIME:
+			dead = true
+			Game.game_over(Game.Death.EYESBLURRY)
+		elif closed_time >= DEATH_TIME:
+			dead = true
+			Game.game_over(Game.Death.EYESCLOSED)
 
 func update_eye(eye, amt):
 	eye.visible = amt > 0.0
