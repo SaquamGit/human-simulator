@@ -6,6 +6,9 @@
 [ext_resource type="Texture2D" uid="uid://0lier47kddra" path="res://scenes/menus/death-screen/death-screen-DIED.png" id="4_er68x"]
 [ext_resource type="FontFile" uid="uid://dss2s4x15hk6p" path="res://pixeloid-font/PixeloidSans.ttf" id="5_4s8hy"]
 [ext_resource type="Script" uid="uid://c7q0th8sl84lr" path="res://scenes/menus/death-screen/death_screen-score.gd" id="6_er68x"]
+[ext_resource type="AudioStream" uid="uid://r3fs8v7ue1yg" path="res://scenes/menus/death-screen/YOU.wav" id="7_8v02n"]
+[ext_resource type="AudioStream" uid="uid://cs302jme1fgq" path="res://scenes/menus/death-screen/DIED.mp3" id="8_tw8u1"]
+[ext_resource type="AudioStream" uid="uid://boi832wrwqyfk" path="res://scenes/menus/death-screen/lordsonny-glass-cinematic-hit-161212.mp3" id="9_1x1yt"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_rkb6p"]
 line_spacing = 0.0
@@ -63,3 +66,14 @@ label_settings = SubResource("LabelSettings_15hd2")
 horizontal_alignment = 1
 autowrap_mode = 1
 script = ExtResource("6_er68x")
+
+[node name="youAudio" type="AudioStreamPlayer" parent="." unique_id=1767367904]
+stream = ExtResource("7_8v02n")
+volume_db = 24.0
+
+[node name="diedAudio" type="AudioStreamPlayer" parent="." unique_id=478048131]
+stream = ExtResource("8_tw8u1")
+volume_db = -8.331
+
+[node name="crashAudio" type="AudioStreamPlayer" parent="." unique_id=1333087854]
+stream = ExtResource("9_1x1yt")

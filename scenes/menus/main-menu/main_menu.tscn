@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://d1js77adm567b" path="res://scenes/menus/main-menu/main-menu.gd" id="2_0rdwk"]
 [ext_resource type="Texture2D" uid="uid://udajemmvcfnj" path="res://scenes/menus/death-screen/death-screen-background.png" id="3_bp7bv"]
 [ext_resource type="FontFile" uid="uid://dss2s4x15hk6p" path="res://pixeloid-font/PixeloidSans.ttf" id="4_kc32e"]
+[ext_resource type="AudioStream" uid="uid://b1uv8byxrias2" path="res://scenes/menus/main-menu/Main Menu.wav" id="5_kc32e"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_rkb6p"]
 font = ExtResource("4_kc32e")
@@ -58,3 +59,7 @@ text = "Play"
 [node name="Quit" type="Button" parent="Buttons" unique_id=696440252]
 layout_mode = 2
 text = "Quit"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2056470866]
+stream = ExtResource("5_kc32e")
+autoplay = true
