@@ -1,11 +1,21 @@
 extends Control
 
+@onready var high_score_label = $HighScore
+@onready var buttons = $Buttons
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+func _ready():
+	high_score_label.text = "HIGH SCORE: " + str(Game.high_score).replace("0", "O")
 
+	$Buttons/Play.pressed.connect(_on_play_pressed)
+	$Buttons/Quit.pressed.connect(_on_quit_pressed)
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+	# hide quit button on browsers
+	if OS.has_feature("web"):
+		$Buttons/Quit.hide()
+
+func _on_play_pressed():
+	Game.reset()
+	get_tree().change_scene_to_file("res://scenes/main.tscn")
+
+func _on_quit_pressed():
+	get_tree().quit()

@@ -2,6 +2,12 @@
 
 [ext_resource type="Theme" uid="uid://3pi52lw3fk1y" path="res://scenes/menus/main-menu/ui_theme.tres" id="1_nvd8m"]
 [ext_resource type="Script" uid="uid://d1js77adm567b" path="res://scenes/menus/main-menu/main-menu.gd" id="2_0rdwk"]
+[ext_resource type="Texture2D" uid="uid://udajemmvcfnj" path="res://scenes/menus/death-screen/death-screen-background.png" id="3_bp7bv"]
+[ext_resource type="FontFile" uid="uid://dss2s4x15hk6p" path="res://pixeloid-font/PixeloidSans.ttf" id="4_kc32e"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rkb6p"]
+font = ExtResource("4_kc32e")
+font_size = 18
 
 [node name="main-menu" type="Control" unique_id=923662673]
 layout_mode = 3
@@ -12,3 +18,43 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_nvd8m")
 script = ExtResource("2_0rdwk")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1804493879]
+self_modulate = Color(0.20609166, 0.20609166, 0.20609166, 1)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_bp7bv")
+
+[node name="Title" type="Label" parent="." unique_id=1263941232]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 5.0
+offset_right = 161.0
+offset_bottom = 27.0
+text = "Human Simulator"
+label_settings = SubResource("LabelSettings_rkb6p")
+horizontal_alignment = 1
+
+[node name="HighScore" type="Label" parent="." unique_id=155995310]
+layout_mode = 0
+offset_top = 27.0
+offset_right = 160.0
+offset_bottom = 38.0
+horizontal_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=1278552196]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 41.0
+offset_right = 100.0
+offset_bottom = 83.0
+alignment = 1
+
+[node name="Play" type="Button" parent="Buttons" unique_id=2086367179]
+layout_mode = 2
+text = "Play"
+
+[node name="Quit" type="Button" parent="Buttons" unique_id=696440252]
+layout_mode = 2
+text = "Quit"
