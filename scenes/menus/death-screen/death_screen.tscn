@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://udajemmvcfnj" path="res://scenes/menus/death-screen/death-screen-background.png" id="2_5nky5"]
 [ext_resource type="Texture2D" uid="uid://bvs5gk07nyts1" path="res://scenes/menus/death-screen/death-screen-YOU.png" id="3_4s8hy"]
 [ext_resource type="Texture2D" uid="uid://0lier47kddra" path="res://scenes/menus/death-screen/death-screen-DIED.png" id="4_er68x"]
-[ext_resource type="FontFile" uid="uid://cufigewq70n85" path="res://pixeloid-font/PixeloidMono.ttf" id="5_4s8hy"]
+[ext_resource type="FontFile" uid="uid://bt2d5flej1inv" path="res://pixeloid-font/PixeloidMono.otf" id="5_4s8hy"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_rkb6p"]
 font = ExtResource("5_4s8hy")
