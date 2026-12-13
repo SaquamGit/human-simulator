@@ -13,7 +13,7 @@ const DEATH_MESSAGES = {
 			"It's okay. Just breathe. In and out."
 			],
 		Death.PUPILFAIL: [
-			"Let your eyes drift or your car will do it too.", 
+			"Let your eyes drift and your car will do it too.", 
 			"Adjust your pupil size to see your phone-- I mean the road.",
 			"Focus your eyes with the scroll wheel."
 			],
