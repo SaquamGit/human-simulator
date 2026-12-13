@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cy4kpx8amsgpj"]
+
+[ext_resource type="Theme" uid="uid://3pi52lw3fk1y" path="res://scenes/menus/main-menu/ui_theme.tres" id="1_nvd8m"]
+[ext_resource type="Script" uid="uid://d1js77adm567b" path="res://scenes/menus/main-menu/main-menu.gd" id="2_0rdwk"]
+
+[node name="main-menu" type="Control" unique_id=923662673]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_nvd8m")
+script = ExtResource("2_0rdwk")

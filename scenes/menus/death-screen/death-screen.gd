@@ -18,8 +18,7 @@ const DIED_END_TIME = 5000.0
 
 const MSG_START_TIME = 6000.0
 const MSG_END_TIME = 6300.0
-const MAIN_MENU_START_TIME = 8000.0
-const MAIN_MENU_END_TIME = 9000.0
+const MAIN_MENU_TIME = 8000.0
 
 func _ready():
 	start_time = Time.get_ticks_msec()
@@ -34,5 +33,8 @@ func _process(_delta):
 	msg.modulate.a = fade(MSG_START_TIME, MSG_END_TIME)
 	bg.modulate.v = 1.0 - fade(MSG_START_TIME, MSG_END_TIME)
 	
+	if time >= MAIN_MENU_TIME:
+		get_tree().change_scene_to_file("res://scenes/menus/main-menu/main_menu.tscn")
+		
 func fade(start: float, end: float):
 	return clampf((time - start) / (end - start), 0.0, 1.0)

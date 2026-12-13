@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://3pi52lw3fk1y"]
+
+[ext_resource type="FontFile" uid="uid://dss2s4x15hk6p" path="res://pixeloid-font/PixeloidSans.ttf" id="1_blmvd"]
+
+[resource]
+default_font = ExtResource("1_blmvd")
+default_font_size = 9
