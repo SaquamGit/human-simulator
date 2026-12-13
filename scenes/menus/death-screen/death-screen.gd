@@ -15,10 +15,10 @@ var CRASH_PLAYED = false
 # START = beginning of fading animaton, END = end of fading animation
 const BG_START_TIME = 0.0
 const BG_END_TIME = 800.0
-const YOU_START_TIME = 1300.0
-const YOU_END_TIME = 1800.0
-const DIED_START_TIME = 2100.0
-const DIED_END_TIME = 2600.0
+const YOU_START_TIME = 1400.0
+const YOU_END_TIME = 1600.0
+const DIED_START_TIME = 2300.0
+const DIED_END_TIME = 2500.0
 
 const MSG_START_TIME = 4000.0
 const MSG_END_TIME = 4300.0
@@ -46,7 +46,7 @@ func _process(_delta):
 		$diedAudio.play()
 		DIED_PLAYED = true
 	
-	if time >= MAIN_MENU_TIME:
+	if time >= MAIN_MENU_TIME or Input.is_action_just_pressed("skip_death_screen"):
 		get_tree().change_scene_to_file("res://scenes/menus/main-menu/main_menu.tscn")
 		
 func fade(start: float, end: float):
