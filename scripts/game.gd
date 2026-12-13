@@ -47,7 +47,7 @@ func game_over(cause: Death):
 	
 	if score > high_score:
 		high_score = score
-		get_tree().change_scene_to_file("res://scenes/menus/death-screen/death_screen.tscn")
+	get_tree().change_scene_to_file("res://scenes/menus/death-screen/death_screen.tscn")
 
 		
 		

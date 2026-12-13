@@ -23,6 +23,7 @@ const MAIN_MENU_END_TIME = 9000.0
 
 func _ready():
 	start_time = Time.get_ticks_msec()
+	msg.text = Game.DEATH_MESSAGES.get(Game.death_cause, [msg.text]).pick_random()
 
 func _process(_delta):
 	time = Time.get_ticks_msec() - start_time
