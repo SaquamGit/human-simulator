@@ -2,7 +2,27 @@ extends Node
 
 signal score_changed(new_score: int)
 
+enum Death {
+	SUFFOCATED,
+	}
+
+const DEATH_MESSAGES = {
+		Death.SUFFOCATED: [
+			"You must breathe to stay alive.", 
+			"It's okay. Just breathe. In and out."
+			]
+		
+}
+
+var is_game_over := false
+var death_cause := -1  # -1 = unknown
+
 var score := 0
+var high_score := 0
+
+
+func _ready():
+	high_score # Make it get your highscore from somewhere
 
 func add_score(amount: int):
 	score += amount
@@ -12,3 +32,18 @@ func add_score(amount: int):
 func reset_score():
 	score = 0
 	score_changed.emit(score)
+	
+func game_over(cause: Death):
+	if is_game_over:
+		return
+	is_game_over = true
+	death_cause = cause
+	
+	if score > high_score:
+		high_score = score
+		get_tree().change_scene_to_file("res://scenes/menus/death-screen/death_screen.tscn")
+
+		
+		
+	
+	

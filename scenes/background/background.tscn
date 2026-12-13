@@ -20,7 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://jwy3pdetw4b0" path="res://scenes/background/gameBG-thumb-1.png" id="17_c16tb"]
 [ext_resource type="Texture2D" uid="uid://bnga2bagwb3e5" path="res://scenes/background/gameBG-thumb-2.png" id="18_2wmjm"]
 [ext_resource type="FontFile" uid="uid://cufigewq70n85" path="res://pixeloid-font/PixeloidMono.ttf" id="20_oh4jf"]
-[ext_resource type="Script" uid="uid://dl0w7wu26fc8x" path="res://scenes/background/score_label.gd" id="21_xfup8"]
+[ext_resource type="Script" uid="uid://dl0w7wu26fc8x" path="res://scenes/background/bb-score.gd" id="21_xfup8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rw746"]
 animations = [{
@@ -160,7 +160,7 @@ offset_left = 66.0
 offset_top = 60.0
 offset_right = 100.0
 offset_bottom = 71.0
-text = "12345"
+text = "idk"
 label_settings = SubResource("LabelSettings_6b31t")
 horizontal_alignment = 1
 text_overrun_behavior = 1

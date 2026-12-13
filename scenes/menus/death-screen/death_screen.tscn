@@ -5,8 +5,14 @@
 [ext_resource type="Texture2D" uid="uid://bvs5gk07nyts1" path="res://scenes/menus/death-screen/death-screen-YOU.png" id="3_4s8hy"]
 [ext_resource type="Texture2D" uid="uid://0lier47kddra" path="res://scenes/menus/death-screen/death-screen-DIED.png" id="4_er68x"]
 [ext_resource type="FontFile" uid="uid://dss2s4x15hk6p" path="res://pixeloid-font/PixeloidSans.ttf" id="5_4s8hy"]
+[ext_resource type="Script" uid="uid://c7q0th8sl84lr" path="res://scenes/menus/death-screen/death_screen-score.gd" id="6_er68x"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_rkb6p"]
+line_spacing = 0.0
+font = ExtResource("5_4s8hy")
+font_size = 9
+
+[sub_resource type="LabelSettings" id="LabelSettings_15hd2"]
 line_spacing = 1.0
 font = ExtResource("5_4s8hy")
 font_size = 9
@@ -17,25 +23,43 @@ anchors_preset = 0
 script = ExtResource("1_vwkpv")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1399648583]
+self_modulate = Color(1, 1, 1, 0)
 position = Vector2(80, 45)
 texture = ExtResource("2_5nky5")
 
 [node name="you" type="Sprite2D" parent="background" unique_id=1294601151]
+modulate = Color(1, 1, 1, 0)
 texture = ExtResource("3_4s8hy")
 
 [node name="died" type="Sprite2D" parent="background" unique_id=1779755579]
+modulate = Color(1, 1, 1, 0)
 position = Vector2(0, -2.6226044e-06)
 texture = ExtResource("4_er68x")
 
 [node name="death-message" type="Label" parent="." unique_id=1953998134]
+modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(154, 90)
 custom_maximum_size = Vector2(154, 90)
 layout_mode = 0
 offset_left = 3.0
 offset_right = 157.0
 offset_bottom = 90.0
-text = "This death message shows up when the cause of death is unknown. "
+text = "This death message shows up when the cause of death is unknown.
+"
 label_settings = SubResource("LabelSettings_rkb6p")
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+
+[node name="score" type="Label" parent="death-message" unique_id=1896947332]
+custom_minimum_size = Vector2(154, 24)
+custom_maximum_size = Vector2(154, 24)
+layout_mode = 0
+offset_top = 66.0
+offset_right = 154.0
+offset_bottom = 90.0
+text = "SCORE: I have no idea"
+label_settings = SubResource("LabelSettings_15hd2")
+horizontal_alignment = 1
+autowrap_mode = 1
+script = ExtResource("6_er68x")

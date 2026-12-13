@@ -14,5 +14,7 @@ func _process(delta):
 	else:
 		var target = 1.0
 		breath = move_toward(breath, target, EXHALE_SPEED * delta)
-	
 	border.modulate.a = breath 
+	
+	if breath == 1.0:
+		Game.game_over(Game.Death.SUFFOCATED)
